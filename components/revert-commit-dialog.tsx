@@ -89,29 +89,30 @@ const AGENT_MODELS = {
     { value: 'grok', label: 'Grok' },
   ],
   gemini: [
+    { value: 'gemini-3.1-pro-preview', label: 'Gemini 3.1 Pro Preview' },
     { value: 'gemini-3-pro-preview', label: 'Gemini 3 Pro Preview' },
     { value: 'gemini-2.5-pro', label: 'Gemini 2.5 Pro' },
     { value: 'gemini-2.5-flash', label: 'Gemini 2.5 Flash' },
   ],
   opencode: [
     { value: 'gpt-5', label: 'GPT-5' },
-    { value: 'gpt-5-mini', label: 'GPT-5 Mini' },
-    { value: 'gpt-5-nano', label: 'GPT-5 Nano' },
+    { value: 'gpt-5-mini', label: 'GPT-5 mini' },
+    { value: 'gpt-5-nano', label: 'GPT-5 nano' },
     { value: 'gpt-4.1', label: 'GPT-4.1' },
     { value: 'claude-sonnet-4-5', label: 'Sonnet 4.5' },
     { value: 'claude-opus-4-5', label: 'Opus 4.5' },
     { value: 'claude-haiku-4-5', label: 'Haiku 4.5' },
   ],
-} as const
+  } as const
 
-const DEFAULT_MODELS = {
+  const DEFAULT_MODELS = {
   claude: 'claude-sonnet-4-5',
   codex: 'openai/gpt-5.1',
   copilot: 'claude-sonnet-4.5',
   cursor: 'auto',
-  gemini: 'gemini-3-pro-preview',
+  gemini: 'gemini-3.1-pro-preview',
   opencode: 'gpt-5',
-} as const
+  } as const
 
 export function RevertCommitDialog({
   open,
